@@ -7,6 +7,8 @@
 * ### What's Changed
     * Upgrade to Poetry 2.x and migrate `pyproject.toml` format.
     * Removed support for Python 3.9 and 3.10.
+    * Added Python 3.15 support.
+    * Added CI test coverage for free-threaded Python 3.14 (3.14t).
 
 * ### Resolved Issues
     * ...
